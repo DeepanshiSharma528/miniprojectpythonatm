@@ -1,0 +1,7 @@
+accNo:101
+firstname:deepanshi
+lastname:sharma
+availablebalance:12000
+username:deepanshi_101
+password:deepanshi_101@101**
+pin:9999

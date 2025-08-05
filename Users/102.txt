@@ -1,0 +1,7 @@
+accNo:102
+firstname:devika 
+lastname:pv
+availablebalance:30000
+username:devika _102
+password:devika _102@102**
+pin:2222
